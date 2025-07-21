@@ -1,0 +1,1 @@
+Project-service é um microseço responsável por gerenciar os projetos que agruparão tarefas, usuários e prazos dentro do sistema.
